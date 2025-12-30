@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "bindgen", "my_macros",
+]
+resolver = "3"
